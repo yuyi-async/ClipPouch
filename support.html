@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipPouch 技术支持 · Support</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+         background: #f5f5f7; color: #1d1d1f; line-height: 1.7; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 32px; margin-bottom: 8px; }
+  .date { color: #6e6e73; font-size: 14px; margin-bottom: 8px; }
+  .nav { font-size: 14px; margin-bottom: 36px; }
+  h2 { font-size: 20px; margin: 0 0 10px; }
+  p, li { font-size: 16px; color: #3a3a3c; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li + li { margin-top: 6px; }
+  .card { background: #fff; border-radius: 16px; padding: 24px 28px; margin-bottom: 20px;
+          box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+  .card p + p { margin-top: 8px; }
+  kbd { font-family: -apple-system, "Helvetica Neue", sans-serif; font-size: 13px;
+        background: #f5f5f7; border: 1px solid #d2d2d7; border-bottom-width: 2px;
+        border-radius: 5px; padding: 1px 6px; }
+  a { color: #0071e3; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  hr { border: 0; border-top: 1px solid #d2d2d7; margin: 48px 0; }
+  .lang { font-size: 13px; color: #6e6e73; margin-bottom: 4px; }
+  .en h1 { font-size: 28px; }
+  .en h2 { font-size: 19px; }
+  code { font-family: "SF Mono", Menlo, monospace; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ClipPouch 技术支持</h1>
+  <p class="date">macOS 14 或更高版本 · 简体中文 / English</p>
+  <p class="nav"><a href="privacy.html">隐私政策 / Privacy Policy</a></p>
+
+  <div class="card">
+    <h2>联系我们</h2>
+    <p>邮箱：<a href="mailto:383987750@qq.com">383987750@qq.com</a></p>
+    <p>通常会在 1–2 个工作日内回复。来信时请附上 macOS 版本、ClipPouch 版本（设置 → About）以及问题的复现步骤；如果方便，请附一张截图。</p>
+  </div>
+
+  <div class="card">
+    <h2>需要授予哪些权限？</h2>
+    <ul>
+      <li><strong>屏幕录制</strong>：区域截图（<kbd>⌘J</kbd>）、录屏和图片文字识别需要此权限。首次使用时系统会提示；如果曾经拒绝，请前往 系统设置 → 隐私与安全性 → 屏幕录制，勾选 ClipPouch，然后重新打开 App。</li>
+      <li><strong>通知</strong>：待办提醒需要此权限。拒绝后仍可创建待办，只是收不到提醒。</li>
+      <li><strong>麦克风 / 摄像头</strong>：仅当你在录屏时主动开启麦克风或摄像头画中画，App 才会请求。</li>
+      <li><strong>登录项</strong>：「登录时启动」会把 App 注册为系统登录项，可在 设置 → General 中开关。</li>
+      <li>App 不需要「辅助功能」权限；在 macOS 上读取剪贴板也不需要授权。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>快捷键与呼出方式</h2>
+    <ul>
+      <li><kbd>⌘0</kbd> 显示 / 隐藏剪贴板侧栏；<kbd>⌘J</kbd> 区域截图。两者都可以在 设置 → Shortcuts 中修改。</li>
+      <li>摇一摇鼠标可以呼出侧栏（可在 设置 → General 关闭）。</li>
+      <li>屏幕边缘的悬浮图标：拖到屏幕边缘会自动半隐藏，鼠标移上去即滑出；可以在设置中隐藏。</li>
+      <li>复制新内容时，悬浮图标会亮起并轻微抖动；侧栏不会自动弹出。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>数据保存在哪里？如何彻底删除？</h2>
+    <ul>
+      <li>剪贴板历史、片段、待办、截图与录屏、识别出的文字以及偏好设置，全部保存在本 App 的 macOS 沙盒容器中（<code>~/Library/Containers/com.flowshelf.app</code>），仅由本 App 在本地读写。</li>
+      <li>删除 App 不会自动删除该容器。如需彻底清除：先退出 ClipPouch，在 Finder 中选取 前往 → 前往文件夹…，输入上面的路径，把这个文件夹移到废纸篓。</li>
+      <li>试用起始日期保存在 macOS 钥匙串中（仅用于计算试用期），普通卸载不会清除它。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>截图、文字识别与翻译</h2>
+    <ul>
+      <li>用 <kbd>⌘J</kbd> 框选区域后，工具栏提供 选择 / 箭头 / 放大镜 / 复制；截图会自动存入侧栏，可以固定、预览和标注。</li>
+      <li>图片文字识别在本机完成，结果可以复制或加入侧栏。</li>
+      <li>「AI 搜索」会用默认浏览器打开 Google 搜索（识别出的文字作为搜索词）；「翻译」会把识别出的文字发送到 Google 翻译——只在你点击时才会发生，详见<a href="privacy.html">隐私政策</a>。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>试用、购买与恢复购买</h2>
+    <ul>
+      <li>ClipPouch 提供免费试用；试用期结束后可在 设置 → Unlock 中一次性购买解锁（不是订阅）。</li>
+      <li>购买与你的 Apple 账户绑定，在所有登录同一账户的 Mac 上都有效；换机后点击 设置 → Unlock → Restore Purchase。</li>
+      <li>如果显示购买不可用：检查网络连接，然后重试 Restore Purchase。账单与退款由 Apple 处理：<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>AI 功能（设备端）</h2>
+    <ul>
+      <li>摘要、整理文本、基于你的侧栏内容问答等 AI 功能使用 Apple 的设备端基础模型运行，数据不会离开你的 Mac。</li>
+      <li>需要 macOS 26 或更高版本，且 Apple 智能在你的设备上可用；不满足条件时，相关菜单会提示不可用，其他功能不受影响。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>语言与反馈</h2>
+    <ul>
+      <li>界面跟随系统语言显示简体中文或 English，功能完全相同。</li>
+      <li>欢迎通过上面的邮箱发送问题反馈和功能建议，建议会在后续版本中评估。</li>
+    </ul>
+  </div>
+
+  <hr>
+
+  <p class="lang">English version below.</p>
+  <div class="en">
+  <h1>ClipPouch Support</h1>
+  <p class="date">macOS 14 or later · 简体中文 / English</p>
+  <p class="nav"><a href="privacy.html">Privacy Policy / 隐私政策</a></p>
+
+  <div class="card">
+    <h2>Contact us</h2>
+    <p>Email: <a href="mailto:383987750@qq.com">383987750@qq.com</a></p>
+    <p>We usually reply within 1–2 business days. Please include your macOS version, the ClipPouch version (Settings → About) and the steps to reproduce the problem; a screenshot helps if you can send one.</p>
+  </div>
+
+  <div class="card">
+    <h2>Which permissions does ClipPouch need?</h2>
+    <ul>
+      <li><strong>Screen Recording</strong>: required for region capture (<kbd>⌘J</kbd>), screen recording and image text recognition. The system asks the first time; if you declined, go to System Settings → Privacy & Security → Screen Recording, tick ClipPouch, then relaunch the app.</li>
+      <li><strong>Notifications</strong>: for to-do reminders. You can still create to-dos without it; you just won't receive reminders.</li>
+      <li><strong>Microphone / Camera</strong>: requested only when you turn on microphone audio or the webcam overlay for a screen recording.</li>
+      <li><strong>Login items</strong>: "Launch at login" registers the app as a login item; toggle it in Settings → General.</li>
+      <li>The app does not need Accessibility access, and reading the clipboard needs no permission on macOS.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Shortcuts and how to open the sidebar</h2>
+    <ul>
+      <li><kbd>⌘0</kbd> shows / hides the clipboard sidebar; <kbd>⌘J</kbd> captures a region. Both can be changed in Settings → Shortcuts.</li>
+      <li>Shake the mouse to summon the sidebar (can be turned off in Settings → General).</li>
+      <li>Floating icon: drag it to a screen edge and it tucks away; it slides out when the pointer touches it. It can be hidden in Settings.</li>
+      <li>When something new is copied, the floating icon lights up and shakes slightly; the sidebar never opens by itself.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Where is my data stored? How do I remove it completely?</h2>
+    <ul>
+      <li>Clipboard history, snippets, to-dos, screenshots and recordings, recognized text and preferences are stored inside the app's macOS sandbox container (<code>~/Library/Containers/com.flowshelf.app</code>) and are read and written locally by this app only.</li>
+      <li>Deleting the app does not delete the container. To remove everything: quit ClipPouch, in Finder choose Go → Go to Folder…, enter the path above and move that folder to the Trash.</li>
+      <li>The trial start date is kept in the macOS keychain (only to compute the trial period) and is not removed by a regular uninstall.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Capture, text recognition and translation</h2>
+    <ul>
+      <li>After you drag a region with <kbd>⌘J</kbd>, the toolbar offers Select / Arrow / Magnifier / Copy; the capture lands on the sidebar automatically and can be pinned, previewed and annotated.</li>
+      <li>Image text recognition runs on your Mac; the result can be copied or added to the sidebar.</li>
+      <li>"AI Search" opens a Google search in your default browser (with the recognized text as the query); "Translate" sends the recognized text to Google Translate — only when you click it. See the <a href="privacy.html">Privacy Policy</a>.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Trial, purchase and restore</h2>
+    <ul>
+      <li>ClipPouch offers a free trial; when it ends you can unlock it with a one-time purchase (not a subscription) in Settings → Unlock.</li>
+      <li>Purchases are linked to your Apple Account and work on every Mac you sign in to; on a new Mac use Settings → Unlock → Restore Purchase.</li>
+      <li>If purchasing is unavailable: check your connection, then try Restore Purchase again. Billing and refunds are handled by Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>On-device AI</h2>
+    <ul>
+      <li>Summaries, text clean-up and questions about your shelf run with Apple's on-device foundation model; nothing leaves your Mac.</li>
+      <li>Requires macOS 26 or later with Apple Intelligence available on your device; otherwise the related menu items say it is unavailable and everything else keeps working.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Language and feedback</h2>
+    <ul>
+      <li>The interface follows your system language (Simplified Chinese or English); the features are identical.</li>
+      <li>Send problem reports and feature suggestions to the email above; suggestions are considered for future releases.</li>
+    </ul>
+  </div>
+  </div>
+</main>
+</body>
+</html>
